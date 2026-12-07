@@ -16,11 +16,11 @@ Figure 1 is a schematic illustration drawn directly in LaTeX and requires no com
       fig2_index.m                Section 3.3, Figure 2
       frontier.m                  Section 5.1, Figure 3
       nb_vs_bisection.m           Section 5.2, Figure 4
-      es_min.m                    linear program for the minimal ES curve psi(alpha) and its derivative
-      psi_one.m                   linear program for psi(1)
-      max_mean_es.m               linear program for the mean--ES problem
-      bisect_lambda_es.m          bisection for the minimal Lambda-ES
-      newton_bisect_lambda_es.m   safeguarded Newton--bisection for the minimal Lambda-ES
+      es_min.m                    linear program for the minimal ES curve ψ(α) and its derivative
+      psi_one.m                   linear program for ψ(1)
+      max_mean_es.m               linear program for the mean–ES problem
+      bisect_lambda_es.m          bisection for the minimal Λ-ES
+      newton_bisect_lambda_es.m   safeguarded Newton–bisection for the minimal Λ-ES
       es_sorted.m, es_emp.m       empirical ES
       es_lambda_emp.m             empirical Lambda-ES
       save_pdf.m, write_lines.m   output utilities
@@ -48,19 +48,21 @@ Figure 1 is a schematic illustration drawn directly in LaTeX and requires no com
 
 The text files in `results/` contain the numbers quoted in the paper:
 
-- **Section 3.3**: 8550 rolling windows; $\Lambda$-ES between $\mathrm{ES}_{0.975}$ and
-  $\mathrm{ES}_{0.99}$ in all windows; endogenous confidence level between 0.976 and 0.990;
-  ratio $\mathrm{ES}_\Lambda/\mathrm{VaR}_\Lambda$ between 1.13 and 1.47, with median 1.28.
-- **Section 5.1**: smallest feasible budget $v^*=3.02\%$, with $\Lambda(v^*)=0.967$ and
-  19 stocks; the $\Lambda$-ES frontier crosses the ES$_{0.95}$ and ES$_{0.90}$ frontiers at
-  $\ell=3.38\%$ and $\ell=4\%$.
-- **Section 5.2**: 26 windows; bisection requires 11 to 15 linear programs per window
-  (363 in total), Newton--bisection 4 to 6 (139 in total); both methods return the
-  optimal value within $10^{-6}$.
+- **Section 3.3.** Across 8,550 rolling windows,
+  $`\mathrm{ES}_{0.975}\le\mathrm{ES}_{\Lambda}\le\mathrm{ES}_{0.99}`$.
+  The endogenous confidence level ranges from 0.976 to 0.990.
+  The ratio $`\mathrm{ES}_{\Lambda}/\mathrm{VaR}_{\Lambda}`$ ranges from 1.13 to 1.47, with a median of 1.28.
+- **Section 5.1.** The smallest feasible budget is $`v^\ast=3.02\%`$,
+  with $`\Lambda(v^\ast)=0.967`$ and 19 stocks. The $`\Lambda`$-ES frontier crosses
+  the $`\mathrm{ES}_{0.95}`$ and $`\mathrm{ES}_{0.90}`$ frontiers at
+  $`\ell=3.38\%`$ and $`\ell=4\%`$, respectively.
+- **Section 5.2.** Across 26 windows, bisection requires 11–15 linear programs per window
+  (363 total), and Newton–bisection requires 4–6 (139 total).
+  Both methods return the optimal value within $`10^{-6}`$.
 
-The number of Newton--bisection steps can differ by one in a few windows with a different
+The number of Newton–bisection steps can differ by one in a few windows with a different
 linear programming solver or version: when the ES-minimizing portfolio is not unique, the
-derivative of $\psi$ is computed at the minimizer returned by the solver (Proposition
+derivative of $`\psi`$ is computed at the minimizer returned by the solver (Proposition
 EC.3(iii) of the paper). The optimal values do not depend on the solver.
 
 ## Citation
