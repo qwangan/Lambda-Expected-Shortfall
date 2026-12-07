@@ -1,0 +1,4 @@
+windows: 8550 (first ends 1992-12-10, last ends 2026-11-27)
+ES_0.975 <= Lambda-ES <= ES_0.99 in all windows: 1
+endogenous level Lambda(ES_Lambda): min 0.9761, max 0.9897
+ratio ES_Lambda/VaR_Lambda: min 1.128, median 1.283, max 1.472

@@ -1,0 +1,8 @@
+windows: 26
+Lambda: beta = 119.9, c = 5.83%
+bracket width: 0.041 to 0.056
+v*: 2.64% to 3.31%, Lambda(v*): 0.954 to 0.979
+stocks in optimal portfolio: 9 to 19
+bisection LPs: 11 to 15, mean 14.0, total 363
+Newton-bisection LPs: 4 to 6, mean 5.3, total 139
+max |v - v*|: bisection 7.7e-07, Newton-bisection 3.4e-07

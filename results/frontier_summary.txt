@@ -1,0 +1,4 @@
+v* = 3.02%, Lambda(v*) = 0.967, stocks at v*: 19
+max |ES_Lambda(optimal portfolio) - ell| over the grid: 6.7e-10
+Lambda(ell) = 0.95 at ell = 3.38%: mean Lambda-ES 0.4443%, mean ES 0.4442%
+Lambda(ell) = 0.90 at ell = 4.00%: mean Lambda-ES 0.7270%, mean ES 0.7270%
