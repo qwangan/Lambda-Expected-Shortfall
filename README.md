@@ -1,4 +1,4 @@
-# Replication package for "Lambda Expected Shortfall"
+# Replication package for "Lambda Expected Shortfall" by F. Bellini, M. Huang, Q. Wang, and R. Wang
 
 This package contains the MATLAB code and the data that reproduce the numerical results
 of Sections 3.3 and 5 of the paper (Figures 2, 3 and 4 and the numbers quoted in the text).
